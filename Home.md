@@ -1,5 +1,5 @@
  ## 개발 자격증 
 
-### 📁 [정보 처리 기사](https://github.com/almond0115/algorithm/wiki/📁-백준)
+### 📁 [정보 처리 기사](https://github.com/viaunixue/dev-certification/wiki/📁-정보-처리-기사)
 
-https://www.acmicpc.net/ 의 문제 풀이 정리
+[2024 수제비 정보처리기사 필기 문제집](https://shopping.interpark.com/product/productInfo.do?prdNo=12634297156&gad_source=1&gclid=CjwKCAiArLyuBhA7EiwA-qo80PSXNqs5YYlsbxdC0cfxSGntksJkCEsZxGJs6rU8X7GSBLl_k8bmQRoC1QQQAvD_BwE) 의 개념 정리
